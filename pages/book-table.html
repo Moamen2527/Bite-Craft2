@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a table | BiteCraft</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../css/book-table.css">
+</head>
+<body>
+<!-- Keep your shared navbar here -->
+<main class="bt">
+  <header class="bt-head">
+    <h1>Pick your seat</h1>
+    <p>Choose a time, then tap a table. The room lights change with the hour.</p>
+  </header>
+
+  <section class="bt-controls" aria-label="Visit details">
+    <label>Date<input type="date" id="bt-date"></label>
+    <label>Time<select id="bt-time"></select></label>
+    <div class="bt-field"><span>Guests</span>
+      <div class="bt-stepper">
+        <button type="button" id="bt-less" aria-label="Fewer guests">−</button>
+        <output id="bt-guests">2</output>
+        <button type="button" id="bt-more" aria-label="More guests">+</button>
+      </div>
+    </div>
+    <label>I'd like<select id="bt-vibe">
+      <option value="any">Any spot</option>
+      <option value="window">By the window</option>
+      <option value="oven">Near the pizza oven</option>
+      <option value="booth">A cosy booth</option>
+      <option value="open">Open floor</option>
+    </select></label>
+    <button type="button" class="bt-btn" id="bt-best">Find my best table</button>
+  </section>
+  <p class="bt-message" id="bt-message" role="status"></p>
+
+  <section class="bt-layout">
+    <div class="bt-room">
+      <div class="bt-view" id="bt-view">
+        <div class="bt-stage" id="bt-stage">
+          <img id="bt-img" width="1671" height="941" alt="3D view of the BiteCraft dining room with six tables">
+          <svg id="bt-fx" viewBox="0 0 1671 941" aria-hidden="true"></svg>
+          <div id="bt-pins"></div>
+        </div>
+        <button type="button" class="bt-chip bt-whole" id="bt-whole" hidden>See whole room</button>
+        <button type="button" class="bt-chip bt-sound" id="bt-sound" aria-pressed="false">Sound off</button>
+        <span class="bt-chip bt-mood" id="bt-mood"></span>
+      </div>
+      <ul class="bt-list" id="bt-list"></ul>
+    </div>
+
+    <aside class="bt-panel">
+      <div id="bt-empty">
+        <h2>No table yet</h2>
+        <p>Tap a number on the map, or let us find one for you.</p>
+      </div>
+      <form id="bt-form" hidden novalidate>
+        <h2 id="bt-title"></h2>
+        <p id="bt-about"></p>
+        <label>Name<input id="bt-name" autocomplete="name" required></label>
+        <label>Phone<input id="bt-phone" type="tel" autocomplete="tel" placeholder="01X XXXX XXXX" required></label>
+        <label>Occasion<select id="bt-occasion">
+          <option>Just eating</option><option>Birthday</option><option>Date night</option><option>Family meal</option>
+        </select></label>
+        <p class="bt-error" id="bt-error" role="alert"></p>
+        <button class="bt-btn">Hold this table</button>
+        <small>Demo only. Nothing is sent to a restaurant.</small>
+      </form>
+      <div id="bt-done" hidden>
+        <img id="bt-ticket" alt="Your demo booking ticket">
+        <div class="bt-actions">
+          <a class="bt-btn" id="bt-download" download="bitecraft-ticket.png">Download ticket</a>
+          <a class="bt-btn bt-ghost" id="bt-ics" download="bitecraft-visit.ics">Add to calendar</a>
+          <button type="button" class="bt-btn bt-ghost" id="bt-again">Cancel and pick again</button>
+        </div>
+      </div>
+    </aside>
+  </section>
+</main>
+<!-- Keep your shared footer here -->
+<script src="../js/book-table-image.js"></script>
+<script src="../js/book-table.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In | BiteCraft</title>
+  <link rel="icon" href="../images/logo/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Caveat:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="login" data-base="../">
+  <main class="container section narrow">
+    <div class="section-heading"><span class="eyebrow">Welcome back</span><h1>Log In</h1></div>
+    <form class="card stack" id="login-form" novalidate>
+      <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"><span class="error" role="alert"></span></div><div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" maxlength="64"><span class="error" role="alert"></span></div>
+      <button class="btn btn-primary">Log In</button>
+      <p class="form-message" role="status"></p>
+      <p class="center">New here? <a href="signup.html">Create an account</a></p>
+    </form>
+  </main>
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/forms.js"></script>
+  <script src="../js/auth.js"></script>
+</body>
+</html>

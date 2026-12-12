@@ -1,0 +1,53 @@
+/* style.css: brand variables, reset and page layout */
+:root {
+  /* Brand colors */
+  --color-primary: #FF7900;
+  --color-cream: #FFF8F0;
+  --color-text: #38231C;
+  --color-white: #FFFFFF;
+  --color-soft-orange: #FFE5C5;
+  --color-error: #B3261E;
+
+  /* Fonts */
+  --font-heading: "Baloo 2", "Trebuchet MS", sans-serif;
+  --font-script: "Caveat", cursive;
+  --font-body: "Nunito", "Segoe UI", sans-serif;
+
+  /* Spacing */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+
+  /* Shape */
+  --radius-card: 1.25rem;
+  --radius-pill: 999px;
+  --shadow-soft: 0 8px 24px rgba(56, 35, 28, 0.08);
+  --shadow-hover: 0 14px 32px rgba(56, 35, 28, 0.14);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-cream);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+button, input { font: inherit; color: inherit; }
+
+h1, h2, h3 { font-family: var(--font-heading); line-height: 1.15; }
+h1 { font-size: clamp(2.25rem, 6vw, 4rem); }
+h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); }
+h3 { font-size: 1.25rem; }
+
+/* Centers content and keeps side gaps on small screens */
+.container { width: min(100% - 2rem, 72rem); margin-inline: auto; }
+.section { padding-block: var(--space-5); }
+
+/* Visible outline for keyboard users */
+:focus-visible { outline: 3px solid var(--color-text); outline-offset: 3px; }

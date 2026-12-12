@@ -1,0 +1,59 @@
+/* pages.css: home, menu, booking, forms and payment */
+.center { text-align: center; margin-top: var(--space-3); }
+.viewer3d { position: relative; height: 26rem; border-radius: var(--radius-card); overflow: hidden; background: #f7e8d6; box-shadow: var(--shadow-soft); }
+.viewer3d canvas { width: 100% !important; height: 100% !important; display: block; cursor: grab; }
+.viewer3d .no3d { display: grid; place-items: center; height: 100%; padding: var(--space-3); text-align: center; }
+
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--space-4); align-items: center; padding-block: var(--space-4); }
+.hero .eyebrow { font-family: var(--font-script); font-size: 2rem; color: var(--color-primary); }
+.hero-text p { margin-bottom: var(--space-2); font-size: 1.1rem; }
+.hero-dish { font-family: var(--font-heading); font-weight: 800; }
+.hero-stage .viewer3d { border: 0.5rem solid var(--color-soft-orange); height: 28rem; }
+.hero-arrows { display: flex; justify-content: center; gap: var(--space-2); margin-top: var(--space-2); }
+
+.feature { text-align: center; padding: var(--space-3); }
+.feature svg { width: 3.5rem; height: 3.5rem; margin: 0 auto var(--space-1); padding: 0.8rem; border-radius: 50%; background: var(--color-soft-orange); fill: none; stroke: var(--color-text); stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+.band { background: var(--color-soft-orange); }
+.studio-previews { max-width: 48rem; margin-inline: auto; }
+.studio-previews a, .categories a { display: block; text-align: center; text-decoration: none; }
+.studio-previews img, .categories img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0.9rem; margin-bottom: var(--space-1); }
+.categories { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); }
+.product-card img, .offer img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0.9rem; }
+.picture-button { border: 0; background: none; padding: 0; cursor: pointer; }
+.offer { display: flex; flex-direction: column; gap: var(--space-1); border: 2px solid var(--color-primary); }
+.offer .btn { margin-top: auto; }
+.offer s { margin-inline-start: var(--space-1); opacity: 0.6; }
+.newsletter { max-width: 40rem; margin-inline: auto; padding: var(--space-4) var(--space-3); }
+.newsletter:hover { transform: none; }
+.newsletter form { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.newsletter .input { flex: 1 1 14rem; width: auto; border-radius: var(--radius-pill); }
+.newsletter .btn { flex: 1 0 auto; }
+
+#filters { margin-bottom: var(--space-2); }
+#count { margin-bottom: var(--space-2); }
+.dish-viewer { height: min(55vh, 22rem); margin-bottom: var(--space-2); }
+
+.narrow { max-width: 30rem; }
+.stack { display: flex; flex-direction: column; gap: var(--space-1); padding: var(--space-3); }
+.stack:hover, .two-columns .card:hover { transform: none; box-shadow: var(--shadow-soft); }
+.two-columns { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--space-3); align-items: start; }
+.form-message { font-weight: 800; text-align: center; }
+.form-message:not(:empty) { padding: var(--space-1) var(--space-2); border-radius: 1rem; background: var(--color-soft-orange); }
+.room { height: 30rem; margin-bottom: var(--space-2); }
+.legend { margin-top: var(--space-1); font-size: 0.9rem; }
+.dot { display: inline-block; width: 0.9rem; height: 0.9rem; margin-inline: 0.75rem 0.25rem; border-radius: 50%; }
+.dot.free { background: #FFE5C5; border: 2px solid #38231C; }
+.dot.chosen { background: #FF7900; }
+.dot.taken { background: #8d7b74; }
+.methods { border: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.methods legend { font-weight: 800; }
+.demo-card { display: flex; flex-direction: column; padding: var(--space-2); border-radius: 1rem; background: var(--color-text); color: var(--color-white); }
+.demo-card span { font-size: 1.35rem; letter-spacing: 0.1em; }
+.spotlight { margin-bottom: var(--space-3); text-align: center; font-weight: 800; }
+.spotlight .viewer3d { height: 18rem; margin-bottom: var(--space-1); }
+
+@media (max-width: 56rem) {
+  .hero, .two-columns { grid-template-columns: minmax(0, 1fr); }
+  .hero { text-align: center; }
+  .hero-stage .viewer3d, .viewer3d, .room { height: 20rem; }
+}

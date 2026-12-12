@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burger Studio | BiteCraft</title>
+  <link rel="icon" href="../images/logo/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Caveat:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/community.css">
+  <link rel="stylesheet" href="../css/studio.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="burger" data-base="../">
+  <main class="container">
+    <div class="studio-intro">
+      <h1>Burger Studio</h1>
+      <p>Stack it your way. Drag to rotate, scroll or pinch to zoom.</p>
+      <p class="remix-note" id="remix-note" hidden></p>
+    </div>
+    <div class="studio">
+      <section class="stage" aria-label="3D preview">
+        <div class="viewer" id="viewer"><p class="loading" id="loading">Preparing your 3D burger…</p></div>
+        <div class="viewer-tools">
+          <button type="button" class="btn btn-soft btn-small" data-tool="left" aria-label="Rotate left">&#8634;</button>
+          <button type="button" class="btn btn-soft btn-small" data-tool="right" aria-label="Rotate right">&#8635;</button>
+          <button type="button" class="btn btn-soft btn-small" data-tool="in" aria-label="Zoom in">+</button>
+          <button type="button" class="btn btn-soft btn-small" data-tool="out" aria-label="Zoom out">&minus;</button>
+          <button type="button" class="btn btn-soft btn-small" data-tool="spin" aria-pressed="false">Auto-rotate</button>
+          <button type="button" class="btn btn-soft btn-small" data-tool="layers" aria-pressed="false">Separate layers</button>
+          <button type="button" class="btn btn-soft btn-small" data-tool="view">Reset view</button>
+        </div>
+      </section>
+      <section class="panel" aria-label="Ingredients and order">
+        <div class="card">
+          <div class="tabs" id="tabs" role="tablist" aria-label="Ingredient groups"></div>
+          <ul class="options" id="options"></ul>
+        </div>
+        <div class="card order">
+          <label for="name">Name your burger</label>
+          <input class="input" id="name" maxlength="40" placeholder="My Burger">
+          <ul class="price-list" id="summary"></ul>
+          <div class="total-row"><span>Total</span><span class="price" id="total" aria-live="polite"></span></div>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" id="add-cart">Add to Cart</button>
+            <button type="button" class="btn btn-primary" id="publish">Publish</button>
+            <button type="button" class="btn btn-soft" id="save">Save</button>
+            <button type="button" class="btn btn-outline" id="reset">Reset</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/vendor/three.bundle.js"></script>
+  <script src="../js/pricing.js"></script>
+  <script src="../js/3d/kit.js"></script>
+  <script src="../js/3d/burger-model.js"></script>
+  <script src="../js/3d/pizza-model.js"></script>
+  <script src="../js/3d/viewer.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/studio.js"></script>
+</body>
+</html>

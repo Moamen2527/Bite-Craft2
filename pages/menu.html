@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | BiteCraft</title>
+  <link rel="icon" href="../images/logo/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Caveat:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/community.css">
+  <link rel="stylesheet" href="../css/studio.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="menu" data-base="../">
+  <main class="container section">
+    <div class="section-heading"><span class="eyebrow">Taste it in 3D</span><h1>Our Menu</h1><p>Tap any picture to see it in 3D.</p></div>
+    <div class="toolbar">
+      <label class="sr-only" for="search">Search the menu</label>
+      <input class="input" type="search" id="search" placeholder="Search the menu">
+    </div>
+    <div class="chips" id="filters" role="group" aria-label="Categories"></div>
+    <p id="count" role="status"></p>
+    <div class="grid" id="products"></div>
+  </main>
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/vendor/three.bundle.js"></script>
+  <script src="../js/3d/kit.js"></script>
+  <script src="../js/3d/burger-model.js"></script>
+  <script src="../js/3d/pizza-model.js"></script>
+  <script src="../js/3d/extras-model.js"></script>
+  <script src="../js/3d/viewer.js"></script>
+  <script src="../js/showcase.js"></script>
+  <script src="../js/menu.js"></script>
+</body>
+</html>

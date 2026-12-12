@@ -1,0 +1,50 @@
+:root {
+  /* Brand colors */
+  --color-primary: #FF7900;
+  --color-primary-hover: #E86D00;
+  --color-cream: #FFF8F0;
+  --color-chocolate: #38231C;
+  --color-white: #FFFFFF;
+  --color-soft-orange: #FFE5C5;
+  --color-muted: #806D63;
+  --color-border: #EDE3D9;
+  --color-success: #278653;
+  --color-error: #C43D32;
+
+  /* Typography */
+  --font-display: "Bricolage Grotesque", "Cairo", sans-serif;
+  --font-body: "DM Sans", "Cairo", sans-serif;
+  --text-xs: clamp(.75rem, .72rem + .1vw, .8125rem);
+  --text-sm: clamp(.875rem, .84rem + .15vw, .9375rem);
+  --text-base: clamp(1rem, .96rem + .2vw, 1.125rem);
+  --text-lg: clamp(1.125rem, 1.05rem + .35vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.1rem + .6vw, 1.625rem);
+  --text-2xl: clamp(1.75rem, 1.35rem + 1.5vw, 2.5rem);
+  --text-3xl: clamp(2.5rem, 1.8rem + 2.8vw, 4rem);
+  --text-display: clamp(3.25rem, 2.2rem + 5vw, 5.5rem);
+
+  /* 8px spacing rhythm, with 4px micro spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --space-7: 64px;
+  --space-8: 96px;
+  --space-9: 128px;
+
+  /* Shape, elevation and layout */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 4px 14px rgb(56 35 28 / 7%);
+  --shadow-md: 0 12px 32px rgb(56 35 28 / 10%);
+  --shadow-lg: 0 24px 64px rgb(56 35 28 / 16%);
+  --shadow-orange: 0 10px 28px rgb(255 121 0 / 25%);
+  --container: 1240px;
+  --header-height: 82px;
+  --transition: 220ms cubic-bezier(.2,.75,.25,1);
+}

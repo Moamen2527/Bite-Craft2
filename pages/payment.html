@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment | BiteCraft</title>
+  <link rel="icon" href="../images/logo/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Caveat:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="payment" data-base="../">
+  <main class="container section">
+    <div class="section-heading"><span class="eyebrow">Last step</span><h1>Payment</h1><p>Demo checkout: no money is taken and no order is sent.</p></div>
+    <div id="done" class="card empty" hidden></div>
+    <div class="two-columns" id="checkout">
+      <form class="card stack" id="payment-form" novalidate>
+        <div class="field"><label for="name">Name</label><input id="name" autocomplete="name" maxlength="40"><span class="error" role="alert"></span></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" type="tel" autocomplete="tel" maxlength="20"><span class="error" role="alert"></span></div>
+        <div class="field"><label for="address">Delivery address</label><input id="address" autocomplete="street-address" maxlength="120"><span class="error" role="alert"></span></div>
+        <fieldset class="methods"><legend>Payment method</legend>
+          <label><input type="radio" name="method" value="cash" checked> Cash on delivery</label>
+          <label><input type="radio" name="method" value="card"> Card (demo)</label>
+        </fieldset>
+        <div class="demo-card" id="demo-card" hidden><strong>Test card</strong><span>4242 4242 4242 4242</span>
+          <small>Never type a real card here. Real card payment needs a secure payment service.</small></div>
+        <button class="btn btn-primary" id="place">Place Demo Order</button>
+      </form>
+      <aside class="card"><h2>Your order</h2><ul class="price-list" id="order"></ul></aside>
+    </div>
+  </main>
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/forms.js"></script>
+  <script src="../js/payment.js"></script>
+</body>
+</html>

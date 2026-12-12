@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Components | BiteCraft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Caveat:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <main class="container section">
+    <div class="section-heading">
+      <span class="eyebrow">Our Menu</span>
+      <h2>Component Preview</h2>
+    </div>
+
+    <p>
+      <button class="btn btn-primary" type="button">Primary button</button>
+      <button class="btn btn-outline" type="button">Outline button</button>
+      <span class="badge">3</span>
+    </p>
+    <br>
+
+    <div class="grid" id="products"></div>
+    <br>
+
+    <div class="quantity">
+      <button type="button" id="minus" aria-label="Decrease quantity">&minus;</button>
+      <strong id="count">1</strong>
+      <button type="button" id="plus" aria-label="Increase quantity">+</button>
+    </div>
+    <br><br>
+
+    <div class="field">
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="Your email address" aria-describedby="email-error">
+      <span class="error" id="email-error">Example error: please enter a valid email.</span>
+    </div>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Demo only: builds cards from data.js
+    const grid = document.getElementById("products");
+    PRODUCTS.forEach((product) => {
+      grid.insertAdjacentHTML("beforeend", `
+        <article class="card product-card">
+          <img src="images/products/placeholder.svg" alt="">
+          <h3>${product.name}</h3>
+          <p>${product.description}</p>
+          <div class="card-footer">
+            <span class="price">${formatPrice(product.price)}</span>
+            <button class="btn btn-primary" type="button">Add</button>
+          </div>
+        </article>`);
+    });
+    grid.addEventListener("click", (event) => {
+      if (event.target.closest("button")) showToast("Demo button: try the real cart from the studios");
+    });
+
+    let quantity = 1;
+    function changeQuantity(step) {
+      quantity = Math.max(1, quantity + step);
+      document.getElementById("count").textContent = quantity;
+    }
+    document.getElementById("minus").onclick = () => changeQuantity(-1);
+    document.getElementById("plus").onclick = () => changeQuantity(1);
+
+    document.querySelectorAll("main > p .btn").forEach((button) => {
+      button.onclick = () => showToast("Button works");
+    });
+  </script>
+
+</body>
+</html>

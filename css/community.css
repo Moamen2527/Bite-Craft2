@@ -1,0 +1,27 @@
+/* community.css: feed, cards, dialogs and profiles */
+.toolbar { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; margin-bottom: var(--space-3); }
+.toolbar input[type="search"] { flex: 1 1 14rem; width: auto; }
+.toolbar select { width: auto; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.feed { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+#profile .chips { margin-block: var(--space-3); }
+.creation { display: flex; flex-direction: column; gap: var(--space-1); }
+.creation-photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0.9rem; }
+.creator { display: flex; align-items: center; gap: var(--space-1); }
+.creator small { display: block; }
+.creator a { font-weight: 800; }
+.tag { margin-inline-start: auto; padding: 0.15rem 0.75rem; border-radius: var(--radius-pill); background: var(--color-soft-orange); font-weight: 800; font-size: 0.85rem; }
+.ingredients { font-size: 0.9rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.credit { font-size: 0.85rem; }
+.link { border: 0; background: none; text-decoration: underline; cursor: pointer; }
+.card-actions { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.creation .card-actions:last-child { margin-top: auto; }
+.avatar { flex: none; width: 2.5rem; height: 2.5rem; border-radius: 50%; object-fit: cover; display: grid; place-items: center; color: #fff; font-weight: 800; }
+.comments { list-style: none; margin-bottom: var(--space-2); }
+.comments li { display: flex; gap: var(--space-1); padding-block: var(--space-1); border-bottom: 1px solid var(--color-soft-orange); overflow-wrap: anywhere; }
+.profile-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+.profile-head > .avatar { width: 6rem; height: 6rem; font-size: 2.5rem; }
+.profile-head h1 { font-size: 2rem; overflow-wrap: anywhere; }
+.profile-text { flex: 1 1 14rem; }
+.stats { display: flex; gap: var(--space-3); text-align: center; }
+.stats dd { font-family: var(--font-heading); font-size: 1.75rem; font-weight: 800; }

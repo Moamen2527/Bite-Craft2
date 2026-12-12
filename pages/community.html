@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community | BiteCraft</title>
+  <link rel="icon" href="../images/logo/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Caveat:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/community.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="community" data-base="../">
+  <main class="container section">
+    <div class="spotlight"><div class="viewer3d" id="spotlight"></div><p id="spotlight-name"></p></div>
+    <div class="section-heading"><span class="eyebrow">Made by food lovers</span><h1>BiteCraft Community</h1>
+      <p>Discover creations, then remix your favorites. This preview includes sample content and saves to this browser only.</p></div>
+    <div class="toolbar">
+      <label class="sr-only" for="search">Search creations</label>
+      <input class="input" type="search" id="search" placeholder="Search by name, ingredient or creator">
+      <div class="chips" id="filters" role="group" aria-label="Category">
+        <button type="button" class="btn btn-soft btn-small" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="btn btn-soft btn-small" data-filter="burger" aria-pressed="false">Burgers</button>
+        <button type="button" class="btn btn-soft btn-small" data-filter="pizza" aria-pressed="false">Pizzas</button>
+      </div>
+      <label class="sr-only" for="sort">Sort</label>
+      <select id="sort"><option value="newest">Newest</option><option value="popular">Most popular</option><option value="liked">Most liked</option></select>
+    </div>
+    <p id="count" aria-live="polite"></p>
+    <div class="grid feed" id="feed"></div>
+  </main>
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/vendor/three.bundle.js"></script>
+  <script src="../js/pricing.js"></script>
+  <script src="../js/3d/kit.js"></script>
+  <script src="../js/3d/burger-model.js"></script>
+  <script src="../js/3d/pizza-model.js"></script>
+  <script src="../js/3d/viewer.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/showcase.js"></script>
+  <script src="../js/spotlight.js"></script>
+  <script src="../js/community.js"></script>
+</body>
+</html>
